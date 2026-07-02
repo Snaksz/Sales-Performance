@@ -1,0 +1,579 @@
+{
+  "kpi": {
+    "total_revenue": 11715312.24,
+    "total_profit": 2129497.99,
+    "profit_margin_pct": 18.2,
+    "orders": 5000,
+    "avg_order_value": 2343.06,
+    "customers": 399,
+    "units_sold": 38084
+  },
+  "region": [
+    {
+      "region": "North America",
+      "total_revenue": 4618582.7,
+      "total_profit": 827929.22,
+      "margin_pct": 17.9,
+      "revenue_share_pct": 39.4
+    },
+    {
+      "region": "Asia Pacific",
+      "total_revenue": 2574397.7,
+      "total_profit": 464980.74,
+      "margin_pct": 18.1,
+      "revenue_share_pct": 22.0
+    },
+    {
+      "region": "Europe",
+      "total_revenue": 2410452.86,
+      "total_profit": 440404.6,
+      "margin_pct": 18.3,
+      "revenue_share_pct": 20.6
+    },
+    {
+      "region": "Latin America",
+      "total_revenue": 1373095.88,
+      "total_profit": 256381.43,
+      "margin_pct": 18.7,
+      "revenue_share_pct": 11.7
+    },
+    {
+      "region": "Middle East",
+      "total_revenue": 738783.1,
+      "total_profit": 139802.0,
+      "margin_pct": 18.9,
+      "revenue_share_pct": 6.3
+    }
+  ],
+  "top_products": [
+    {
+      "product": "Laptop Pro 15",
+      "category": "Electronics",
+      "units_sold": 2236,
+      "total_revenue": 2883235.22,
+      "total_profit": 525080.42,
+      "margin_pct": 18.2
+    },
+    {
+      "product": "Laptop Air 13",
+      "category": "Electronics",
+      "units_sold": 1755,
+      "total_revenue": 1579476.11,
+      "total_profit": 242164.23,
+      "margin_pct": 15.3
+    },
+    {
+      "product": "Smartphone X",
+      "category": "Electronics",
+      "units_sold": 1867,
+      "total_revenue": 1559663.88,
+      "total_profit": 280355.31,
+      "margin_pct": 18.0
+    },
+    {
+      "product": "Tablet 10",
+      "category": "Electronics",
+      "units_sold": 2036,
+      "total_revenue": 1115819.38,
+      "total_profit": 148072.09,
+      "margin_pct": 13.3
+    },
+    {
+      "product": "Standing Desk",
+      "category": "Furniture",
+      "units_sold": 1915,
+      "total_revenue": 894693.35,
+      "total_profit": 200633.36,
+      "margin_pct": 22.4
+    },
+    {
+      "product": "Smartphone Lite",
+      "category": "Electronics",
+      "units_sold": 1998,
+      "total_revenue": 792589.89,
+      "total_profit": 68363.26,
+      "margin_pct": 8.6
+    },
+    {
+      "product": "4K Monitor 27",
+      "category": "Electronics",
+      "units_sold": 1931,
+      "total_revenue": 609588.81,
+      "total_profit": 126436.6,
+      "margin_pct": 20.7
+    },
+    {
+      "product": "Office Chair",
+      "category": "Furniture",
+      "units_sold": 2113,
+      "total_revenue": 518603.93,
+      "total_profit": 113552.22,
+      "margin_pct": 21.9
+    },
+    {
+      "product": "Printer All-in-One",
+      "category": "Office",
+      "units_sold": 1831,
+      "total_revenue": 345246.85,
+      "total_profit": 49219.02,
+      "margin_pct": 14.3
+    },
+    {
+      "product": "Filing Cabinet",
+      "category": "Furniture",
+      "units_sold": 1976,
+      "total_revenue": 276179.93,
+      "total_profit": -62486.08,
+      "margin_pct": -22.6
+    }
+  ],
+  "category": [
+    {
+      "category": "Electronics",
+      "total_revenue": 8540373.29,
+      "total_profit": 1390471.91,
+      "margin_pct": 16.3
+    },
+    {
+      "category": "Accessories",
+      "total_revenue": 892877.28,
+      "total_profit": 342517.84,
+      "margin_pct": 38.4
+    },
+    {
+      "category": "Furniture",
+      "total_revenue": 1779640.06,
+      "total_profit": 267501.49,
+      "margin_pct": 15.0
+    },
+    {
+      "category": "Office",
+      "total_revenue": 502421.61,
+      "total_profit": 129006.75,
+      "margin_pct": 25.7
+    }
+  ],
+  "loss_products": [
+    {
+      "product": "Filing Cabinet",
+      "category": "Furniture",
+      "units_sold": 1976,
+      "total_revenue": 276179.93,
+      "total_profit": -62486.08,
+      "margin_pct": -22.6,
+      "avg_discount_pct": 22.1,
+      "return_rate_pct": 7.9
+    },
+    {
+      "product": "Laptop Sleeve",
+      "category": "Accessories",
+      "units_sold": 1634,
+      "total_revenue": 39766.22,
+      "total_profit": -9618.58,
+      "margin_pct": -24.2,
+      "avg_discount_pct": 30.5,
+      "return_rate_pct": 5.9
+    },
+    {
+      "product": "Phone Case",
+      "category": "Accessories",
+      "units_sold": 1939,
+      "total_revenue": 31351.51,
+      "total_profit": -7798.14,
+      "margin_pct": -24.9,
+      "avg_discount_pct": 35.2,
+      "return_rate_pct": 8.1
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2023-01",
+      "total_revenue": 294978.96,
+      "total_profit": 60787.43,
+      "orders": 144
+    },
+    {
+      "month": "2023-02",
+      "total_revenue": 251792.85,
+      "total_profit": 42659.08,
+      "orders": 120
+    },
+    {
+      "month": "2023-03",
+      "total_revenue": 611216.87,
+      "total_profit": 108472.14,
+      "orders": 238
+    },
+    {
+      "month": "2023-04",
+      "total_revenue": 465972.16,
+      "total_profit": 83038.43,
+      "orders": 226
+    },
+    {
+      "month": "2023-05",
+      "total_revenue": 559275.24,
+      "total_profit": 104427.11,
+      "orders": 184
+    },
+    {
+      "month": "2023-06",
+      "total_revenue": 375265.72,
+      "total_profit": 61562.37,
+      "orders": 193
+    },
+    {
+      "month": "2023-07",
+      "total_revenue": 567079.9,
+      "total_profit": 110201.85,
+      "orders": 205
+    },
+    {
+      "month": "2023-08",
+      "total_revenue": 331564.14,
+      "total_profit": 53849.16,
+      "orders": 158
+    },
+    {
+      "month": "2023-09",
+      "total_revenue": 346504.34,
+      "total_profit": 60449.45,
+      "orders": 188
+    },
+    {
+      "month": "2023-10",
+      "total_revenue": 401602.7,
+      "total_profit": 72192.4,
+      "orders": 185
+    },
+    {
+      "month": "2023-11",
+      "total_revenue": 764375.23,
+      "total_profit": 139029.93,
+      "orders": 305
+    },
+    {
+      "month": "2023-12",
+      "total_revenue": 834794.15,
+      "total_profit": 153098.44,
+      "orders": 366
+    },
+    {
+      "month": "2024-01",
+      "total_revenue": 296750.76,
+      "total_profit": 54467.11,
+      "orders": 149
+    },
+    {
+      "month": "2024-02",
+      "total_revenue": 316001.75,
+      "total_profit": 61788.21,
+      "orders": 125
+    },
+    {
+      "month": "2024-03",
+      "total_revenue": 537390.53,
+      "total_profit": 101609.76,
+      "orders": 217
+    },
+    {
+      "month": "2024-04",
+      "total_revenue": 515083.65,
+      "total_profit": 96578.12,
+      "orders": 238
+    },
+    {
+      "month": "2024-05",
+      "total_revenue": 383138.86,
+      "total_profit": 64667.86,
+      "orders": 188
+    },
+    {
+      "month": "2024-06",
+      "total_revenue": 451089.04,
+      "total_profit": 75721.71,
+      "orders": 197
+    },
+    {
+      "month": "2024-07",
+      "total_revenue": 448111.01,
+      "total_profit": 84257.38,
+      "orders": 179
+    },
+    {
+      "month": "2024-08",
+      "total_revenue": 575182.17,
+      "total_profit": 96722.35,
+      "orders": 200
+    },
+    {
+      "month": "2024-09",
+      "total_revenue": 302931.99,
+      "total_profit": 52403.62,
+      "orders": 185
+    },
+    {
+      "month": "2024-10",
+      "total_revenue": 379514.17,
+      "total_profit": 77574.19,
+      "orders": 170
+    },
+    {
+      "month": "2024-11",
+      "total_revenue": 884740.03,
+      "total_profit": 158918.79,
+      "orders": 315
+    },
+    {
+      "month": "2024-12",
+      "total_revenue": 820956.02,
+      "total_profit": 155021.1,
+      "orders": 325
+    }
+  ],
+  "seasonality": [
+    {
+      "month": "Jan",
+      "avg_revenue": 295864.86
+    },
+    {
+      "month": "Feb",
+      "avg_revenue": 283897.3
+    },
+    {
+      "month": "Mar",
+      "avg_revenue": 574303.7
+    },
+    {
+      "month": "Apr",
+      "avg_revenue": 490527.91
+    },
+    {
+      "month": "May",
+      "avg_revenue": 471207.05
+    },
+    {
+      "month": "Jun",
+      "avg_revenue": 413177.38
+    },
+    {
+      "month": "Jul",
+      "avg_revenue": 507595.46
+    },
+    {
+      "month": "Aug",
+      "avg_revenue": 453373.16
+    },
+    {
+      "month": "Sep",
+      "avg_revenue": 324718.16
+    },
+    {
+      "month": "Oct",
+      "avg_revenue": 390558.43
+    },
+    {
+      "month": "Nov",
+      "avg_revenue": 824557.63
+    },
+    {
+      "month": "Dec",
+      "avg_revenue": 827875.08
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": "CUST-0204",
+      "segment": "Enterprise",
+      "region": "Asia Pacific",
+      "orders": 38,
+      "lifetime_revenue": 253969.37,
+      "lifetime_profit": 49244.37,
+      "avg_order_value": 6683.4
+    },
+    {
+      "customer_id": "CUST-0075",
+      "segment": "Enterprise",
+      "region": "North America",
+      "orders": 38,
+      "lifetime_revenue": 221462.81,
+      "lifetime_profit": 38282.86,
+      "avg_order_value": 5827.97
+    },
+    {
+      "customer_id": "CUST-0350",
+      "segment": "Enterprise",
+      "region": "Latin America",
+      "orders": 40,
+      "lifetime_revenue": 199025.95,
+      "lifetime_profit": 33804.21,
+      "avg_order_value": 4975.65
+    },
+    {
+      "customer_id": "CUST-0292",
+      "segment": "Enterprise",
+      "region": "Latin America",
+      "orders": 39,
+      "lifetime_revenue": 195054.51,
+      "lifetime_profit": 38556.34,
+      "avg_order_value": 5001.4
+    },
+    {
+      "customer_id": "CUST-0052",
+      "segment": "Enterprise",
+      "region": "Latin America",
+      "orders": 30,
+      "lifetime_revenue": 181802.45,
+      "lifetime_profit": 32472.84,
+      "avg_order_value": 6060.08
+    },
+    {
+      "customer_id": "CUST-0176",
+      "segment": "Enterprise",
+      "region": "Europe",
+      "orders": 36,
+      "lifetime_revenue": 181099.55,
+      "lifetime_profit": 34549.06,
+      "avg_order_value": 5030.54
+    },
+    {
+      "customer_id": "CUST-0009",
+      "segment": "Enterprise",
+      "region": "North America",
+      "orders": 29,
+      "lifetime_revenue": 180486.51,
+      "lifetime_profit": 33848.49,
+      "avg_order_value": 6223.67
+    },
+    {
+      "customer_id": "CUST-0294",
+      "segment": "Enterprise",
+      "region": "North America",
+      "orders": 42,
+      "lifetime_revenue": 176632.45,
+      "lifetime_profit": 31461.45,
+      "avg_order_value": 4205.53
+    },
+    {
+      "customer_id": "CUST-0341",
+      "segment": "Enterprise",
+      "region": "North America",
+      "orders": 33,
+      "lifetime_revenue": 172033.73,
+      "lifetime_profit": 27990.65,
+      "avg_order_value": 5213.14
+    },
+    {
+      "customer_id": "CUST-0164",
+      "segment": "Enterprise",
+      "region": "Asia Pacific",
+      "orders": 29,
+      "lifetime_revenue": 170378.34,
+      "lifetime_profit": 24442.53,
+      "avg_order_value": 5875.12
+    }
+  ],
+  "pareto": {
+    "top20pct_customers": 80,
+    "top20pct_revenue_share_pct": 78.2
+  },
+  "segment": [
+    {
+      "segment": "Enterprise",
+      "customers": 68,
+      "orders": 2126,
+      "total_revenue": 8775304.36,
+      "total_profit": 1589590.72,
+      "avg_order_value": 4127.61
+    },
+    {
+      "segment": "SMB",
+      "customers": 134,
+      "orders": 1787,
+      "total_revenue": 2299964.96,
+      "total_profit": 423530.89,
+      "avg_order_value": 1287.05
+    },
+    {
+      "segment": "Consumer",
+      "customers": 197,
+      "orders": 1087,
+      "total_revenue": 640042.92,
+      "total_profit": 116376.38,
+      "avg_order_value": 588.82
+    }
+  ],
+  "channel": [
+    {
+      "channel": "Online",
+      "orders": 2682,
+      "total_revenue": 5996557.35,
+      "total_profit": 1091432.59,
+      "margin_pct": 18.2
+    },
+    {
+      "channel": "Retail",
+      "orders": 1524,
+      "total_revenue": 3808260.73,
+      "total_profit": 703818.88,
+      "margin_pct": 18.5
+    },
+    {
+      "channel": "Partner",
+      "orders": 794,
+      "total_revenue": 1910494.16,
+      "total_profit": 334246.52,
+      "margin_pct": 17.5
+    }
+  ],
+  "discount_bands": [
+    {
+      "discount_band": "0%",
+      "order_lines": 236,
+      "revenue": 514671.57,
+      "profit": 153838.07,
+      "margin_pct": 29.9
+    },
+    {
+      "discount_band": "1-10%",
+      "order_lines": 2208,
+      "revenue": 6252303.4,
+      "profit": 1404298.0,
+      "margin_pct": 22.5
+    },
+    {
+      "discount_band": "11-20%",
+      "order_lines": 1797,
+      "revenue": 4488549.83,
+      "profit": 625350.12,
+      "margin_pct": 13.9
+    },
+    {
+      "discount_band": "21-30%",
+      "order_lines": 418,
+      "revenue": 392454.68,
+      "profit": -32373.66,
+      "margin_pct": -8.2
+    },
+    {
+      "discount_band": "30%+",
+      "order_lines": 341,
+      "revenue": 67332.76,
+      "profit": -21614.54,
+      "margin_pct": -32.1
+    }
+  ],
+  "yoy": [
+    {
+      "year": 2023,
+      "total_revenue": 5804422.26,
+      "total_profit": 1049767.79
+    },
+    {
+      "year": 2024,
+      "total_revenue": 5910889.98,
+      "total_profit": 1079730.2
+    }
+  ],
+  "yoy_growth_pct": 1.8
+}
